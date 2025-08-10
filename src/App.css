@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #E6E6FA 0%, #FFB6C1 50%, #FFFFE0 100%);
+  min-height: 100vh;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Estilos globales para botones */
+.btn-primary {
+  background: linear-gradient(45deg, #DA70D6, #DDA0DD);
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(218, 112, 214, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(218, 112, 214, 0.4);
+  background: linear-gradient(45deg, #DA70D6, #BA55D3);
+}
+
+.btn-secondary {
+  background: linear-gradient(45deg, #FFB6C1, #FFC0CB);
+  border: none;
+  color: #8B4513;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(255, 182, 193, 0.3);
+}
+
+.btn-warning {
+  background: linear-gradient(45deg, #FFFFE0, #F0E68C);
+  border: none;
+  color: #8B4513;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(240, 230, 140, 0.3);
+}
+
+/* Estilos para inputs */
+.form-input {
+  width: 100%;
+  padding: 15px 20px;
+  border: 2px solid #E6E6FA;
+  border-radius: 25px;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.8);
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #DA70D6;
+  box-shadow: 0 0 20px rgba(218, 112, 214, 0.2);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.form-input::placeholder {
+  color: #B19CD9;
+}
